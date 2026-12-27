@@ -1,5 +1,10 @@
 # LLM Eval Workbench — Claude vs GPT, judged
 
+## Live demo
+
+https://upwork-demo-w1326-m-senior-ai-archi.vercel.app
+
+
 A small eval harness built with Next.js. You run a prompt against two models, score each answer with an **LLM-as-a-judge** (a 0–100 score, a one-line rationale and a failure-mode tag) plus a **deterministic rubric-coverage metric**, and get a side-by-side verdict that names a winner. You can share a full run as a URL.
 
 ## What it demonstrates
